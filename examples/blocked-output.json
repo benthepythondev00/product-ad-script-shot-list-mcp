@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "status": "error",
+  "charged": false,
+  "billed_event": null,
+  "product_url": "https://httpbin.org/status/403",
+  "canonical_url": null,
+  "product_title": null,
+  "brand": null,
+  "price": null,
+  "currency": null,
+  "tone_requested": "direct-ugc",
+  "tone_applied": null,
+  "target_duration_s": null,
+  "hooks": [],
+  "scenes": [],
+  "extracted_facts": [],
+  "validation": {
+    "schema_valid": false,
+    "page_grounded": false,
+    "distinct_hooks_count": 0,
+    "scene_count": 0,
+    "rejected_claims_count": 0
+  },
+  "local_edit_guide": null,
+  "error_code": "blocked_page",
+  "error_message": "The product page blocked automated access (HTTP 403). Use a publicly accessible product URL. No kit charge applied.",
+  "rejected_claims": [],
+  "generated_at": "2026-12-21T10:05:47.762239+00:00"
+}

@@ -1,0 +1,62 @@
+{
+  "manifest_version": "0.3",
+  "name": "product-ad-script-shot-list-mcp",
+  "display_name": "Product Ad Script & Shot List from a Product URL",
+  "version": "1.0.0",
+  "description": "Turn a product URL into a reel kit: hooks, script, shot list and page facts.",
+  "long_description": "One MCP tool over the Product Ad Script & Shot List Apify Actor: product_url_to_reel_kit returns three opening hooks, a problem/solution voiceover script, a shot list with 9:16 AI-video prompts, page-grounded supporting facts and an optional video_job_id field. Paid calls use APIFY_TOKEN.",
+  "author": {
+    "name": "benthepythondev",
+    "url": "https://apify.com/benthepythondev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/product-ad-script-shot-list-mcp.git"
+  },
+  "homepage": "https://apify.com/benthepythondev/product-ad-script-shot-list-api",
+  "documentation": "https://github.com/benthepythondev00/product-ad-script-shot-list-mcp#readme",
+  "support": "https://github.com/benthepythondev00/product-ad-script-shot-list-mcp/issues",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "product-url",
+    "reel-kit",
+    "tiktok-shop",
+    "ugc",
+    "shot-list",
+    "ad-script",
+    "apify"
+  ],
+  "tools": [
+    {
+      "name": "product_url_to_reel_kit",
+      "description": "Turn a public product page URL into an editable short-video reel kit: hooks, voiceover script, shot list, AI-video prompts and page-grounded facts."
+    }
+  ],
+  "compatibility": {
+    "platforms": ["darwin", "win32", "linux"],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server/index.js"],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  },
+  "user_config": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/settings/integrations. Required for product_url_to_reel_kit.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

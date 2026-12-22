@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "charged": true,
+  "billed_event": "apify-default-dataset-item",
+  "product_url": "https://www.peakdesign.com/products/tech-pouch",
+  "canonical_url": "https://www.peakdesign.com/products/tech-pouch",
+  "product_title": "Tech Pouch",
+  "brand": "Peak Design",
+  "price": "49.95",
+  "currency": "USD",
+  "tone_requested": "direct-ugc",
+  "tone_applied": "direct-ugc",
+  "target_duration_s": 25,
+  "hooks": [
+    {
+      "hook_id": "H1",
+      "angle": "problem_interrupt",
+      "opening_line": "Stop wasting time digging through a tangled mess of cables at the bottom of your bag.",
+      "visual_action": "Creator shakes an unorganized backpack filled with messy charging cords.",
+      "on_screen_text": "Stop digging for cables!",
+      "supporting_fact_id": "F4",
+      "supporting_fact": "Whether storing cables, everyday gear, or travel essentials, Tech Pouch offers unrivaled organization and ease of access.",
+      "editable_fields": [
+        "opening_line",
+        "on_screen_text",
+        "visual_action"
+      ]
+    },
+    {
+      "hook_id": "H2",
+      "angle": "visual_proof",
+      "opening_line": "Watch how fast I can grab my everyday gear from this single pouch.",
+      "visual_action": "Creator quickly unzips the tech pouch and pulls out multiple items smoothly.",
+      "on_screen_text": "Instant access to gear",
+      "supporting_fact_id": "F4",
+      "supporting_fact": "Whether storing cables, everyday gear, or travel essentials, Tech Pouch offers unrivaled organization and ease of access.",
+      "editable_fields": [
+        "opening_line",
+        "on_screen_text",
+        "visual_action"
+      ]
+    },
+    {
+      "hook_id": "H3",
+      "angle": "contrarian_question",
+      "opening_line": "Why are you still using cheap bags that make organizing your travel essentials impossible?",
+      "visual_action": "Creator holds up a flimsy zip-lock bag, shakes head, and drops it out of frame.",
+      "on_screen_text": "Time for an upgrade",
+      "supporting_fact_id": "F4",
+      "supporting_fact": "Whether storing cables, everyday gear, or travel essentials, Tech Pouch offers unrivaled organization and ease of access.",
+      "editable_fields": [
+        "opening_line",
+        "on_screen_text",
+        "visual_action"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "beat": "problem",
+      "start_s": 0,
+      "end_s": 4,
+      "voiceover_line": "If your everyday gear and cables are always a mess in your bag, listen up.",
+      "shot_direction": "Close-up of creator pulling a tangled ball of cords out of a backpack in a brightly lit room.",
+      "on_screen_text": "Messy cables?",
+      "video_prompt": "9:16 vertical smartphone video, bright daylight, close-up shot of hands struggling with tangled black charging cables inside a backpack.",
+      "supporting_fact_id": "F4",
+      "supporting_fact": "Whether storing cables, everyday gear, or travel essentials, Tech Pouch offers unrivaled organization and ease of access.",
+      "editable_fields": [
+        "voiceover_line",
+        "on_screen_text",
+        "shot_direction",
+        "video_prompt"
+      ]
+    },
+    {
+      "scene_number": 2,
+      "beat": "agitation",
+      "start_s": 4,
+      "end_s": 8,
+      "voiceover_line": "Standard bags just don't give you the clean setup you need when you are on the move.",
+      "shot_direction": "Medium shot of creator tossing aside a messy fabric pouch in frustration.",
+      "on_screen_text": "Time for a change",
+      "video_prompt": "9:16 vertical video, eye-level angle, creator sitting at a desk looking frustrated while sorting through unorganized items.",
+      "supporting_fact_id": "F4",
+      "supporting_fact": "Whether storing cables, everyday gear, or travel essentials, Tech Pouch offers unrivaled organization and ease of access.",
+      "editable_fields": [
+        "voiceover_line",
+        "on_screen_text",
+        "shot_direction",
+        "video_prompt"
+      ]
+    },
+    {
+      "scene_number": 3,
+      "beat": "product_reveal",
+      "start_s": 8,
+      "end_s": 14,
+      "voiceover_line": "This is the Tech Pouch by Peak Design, built to fix all your storage issues.",
+      "shot_direction": "Creator holds up the Tech Pouch to the camera, rotating it slowly to show the exterior material and zippers.",
+      "on_screen_text": "Tech Pouch by Peak Design",
+      "video_prompt": "9:16 vertical video, macro close-up of a clean gray tech pouch held against a neutral background, professional studio lighting.",
+      "supporting_fact_id": "F1",
+      "supporting_fact": "Product name: Tech Pouch",
+      "editable_fields": [
+        "voiceover_line",
+        "on_screen_text",
+        "shot_direction",
+        "video_prompt"
+      ]
+    },
+    {
+      "scene_number": 4,
+      "beat": "solution_demo",
+      "start_s": 14,
+      "end_s": 20,
+      "voiceover_line": "Whether storing cables, everyday gear, or travel essentials, Tech Pouch offers unrivaled organization and ease of access.",
+      "shot_direction": "Over-the-shoulder shot showing the creator unzipping the pouch and sliding items into dedicated interior pockets.",
+      "on_screen_text": "Unrivaled organization",
+      "video_prompt": "9:16 vertical video, top-down perspective, hands neatly organizing cables and small gear inside open compartments of the Tech Pouch.",
+      "supporting_fact_id": "F4",
+      "supporting_fact": "Whether storing cables, everyday gear, or travel essentials, Tech Pouch offers unrivaled organization and ease of access.",
+      "editable_fields": [
+        "voiceover_line",
+        "on_screen_text",
+        "shot_direction",
+        "video_prompt"
+      ]
+    },
+    {
+      "scene_number": 5,
+      "beat": "cta",
+      "start_s": 20,
+      "end_s": 25,
+      "voiceover_line": "Get yours today right here on TikTok Shop for USD 49.95.",
+      "shot_direction": "Creator smiles, holding the fully zipped Tech Pouch, pointing downward toward the pinned shopping cart link.",
+      "on_screen_text": "USD 49.95 - Shop Now",
+      "video_prompt": "9:16 vertical video, upbeat creator pointing down at the TikTok shop product card overlay, clean indoor background.",
+      "supporting_fact_id": "F3",
+      "supporting_fact": "Listed price: USD 49.95",
+      "editable_fields": [
+        "voiceover_line",
+        "on_screen_text",
+        "shot_direction",
+        "video_prompt"
+      ]
+    }
+  ],
+  "extracted_facts": [
+    {
+      "fact_id": "F1",
+      "category": "product_name",
+      "text": "Product name: Tech Pouch",
+      "source": "json_ld"
+    },
+    {
+      "fact_id": "F2",
+      "category": "brand",
+      "text": "Brand: Peak Design",
+      "source": "json_ld"
+    },
+    {
+      "fact_id": "F3",
+      "category": "price",
+      "text": "Listed price: USD 49.95",
+      "source": "json_ld"
+    },
+    {
+      "fact_id": "F4",
+      "category": "description",
+      "text": "Whether storing cables, everyday gear, or travel essentials, Tech Pouch offers unrivaled organization and ease of access.",
+      "source": "json_ld"
+    }
+  ],
+  "validation": {
+    "schema_valid": true,
+    "page_grounded": true,
+    "distinct_hooks_count": 3,
+    "scene_count": 5,
+    "rejected_claims_count": 0
+  },
+  "local_edit_guide": {
+    "description": "Change any single hook or scene field locally in JSON or a spreadsheet without re-running or paying again.",
+    "hook_paths": [
+      "hooks[0].opening_line",
+      "hooks[1].opening_line",
+      "hooks[2].opening_line"
+    ],
+    "scene_voiceover_paths": [
+      "scenes[0].voiceover_line",
+      "scenes[1].voiceover_line",
+      "scenes[2].voiceover_line",
+      "scenes[3].voiceover_line",
+      "scenes[4].voiceover_line"
+    ],
+    "editable_hook_fields": [
+      "opening_line",
+      "on_screen_text",
+      "visual_action"
+    ],
+    "editable_scene_fields": [
+      "voiceover_line",
+      "on_screen_text",
+      "shot_direction",
+      "video_prompt"
+    ]
+  },
+  "error_code": null,
+  "error_message": null,
+  "rejected_claims": [],
+  "generated_at": "2026-12-21T12:18:27.038447+00:00"
+}

@@ -1,0 +1,102 @@
+{
+  "version": "1.0.0",
+  "name": "product-ad-script-shot-list-mcp",
+  "actor": {
+    "name": "product-ad-script-shot-list-api",
+    "username": "benthepythondev",
+    "apify_slug": "benthepythondev~product-ad-script-shot-list-api",
+    "actor_id": "b2VKCdX0MGo8T8fhI",
+    "apify_url": "https://apify.com/benthepythondev/product-ad-script-shot-list-api",
+    "markdown_url": "https://apify.com/benthepythondev/product-ad-script-shot-list-api.md",
+    "pricing_url": "https://apify.com/benthepythondev/product-ad-script-shot-list-api/pricing",
+    "hosted_mcp_url": "https://mcp.apify.com/?tools=benthepythondev/product-ad-script-shot-list-api",
+    "hosted_mcp_tool": "benthepythondev--product-ad-script-shot-list-api",
+    "repo_url": "https://github.com/benthepythondev00/product-ad-script-shot-list-mcp",
+    "raw_url": "https://raw.githubusercontent.com/benthepythondev00/product-ad-script-shot-list-mcp/main",
+    "registry_name": "io.github.benthepythondev00/product-ad-script-shot-list",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.benthepythondev00%2Fproduct-ad-script-shot-list/versions/latest",
+    "glama_url": "https://glama.ai/mcp/servers/benthepythondev00/product-ad-script-shot-list-mcp"
+  },
+  "sample": {
+    "run_id": "NQFq7O8yk2cmSPbqJ",
+    "dataset_id": "cac2OPwbahayi86j1",
+    "build": "1.0.13",
+    "latest_build": "1.0.14",
+    "blocked_run_id": "gDkYR8bEKbBedeXM8",
+    "blocked_dataset_id": "D1yPuNo4Uh15K5z3Z",
+    "captured_at": "2026-12-22",
+    "product_url": "https://www.peakdesign.com/products/tech-pouch",
+    "note": "One real ok row from the live Apify Actor with three opening hooks, five scenes and four page facts."
+  },
+  "pricing": {
+    "checked_on": "2026-12-22",
+    "currency": "USD",
+    "apify": {
+      "effective": "2027-01-04T11:05:15Z",
+      "billing": "pay-per-event",
+      "events": {
+        "product-reel-kit": {
+          "per": "validated, page-grounded reel kit row",
+          "usd": {
+            "free": 0.05,
+            "bronze": 0.05,
+            "silver": 0.045,
+            "gold": 0.04,
+            "platinum": 0.04,
+            "diamond": 0.04
+          }
+        }
+      },
+      "zero_charge_outcomes": [
+        "blocked_page",
+        "robots_disallowed",
+        "thin_page",
+        "page_not_found",
+        "unsupported_claim_detected"
+      ],
+      "note": "Published Apify schedule for product-reel-kit effective 2027-01-04T11:05:15Z; the Apify Store pricing page is authoritative and the active schedule can differ before that time. Blocked, thin, missing or unsupported pages carry no product-reel-kit charge."
+    }
+  },
+  "limits": {
+    "wrapper_calls_per_minute": 12,
+    "upstream_timeout_seconds": 150,
+    "run_memory_mbytes": 512,
+    "note": "One validated kit row per run. The wrapper rate limit and timeout are configurable with REEL_KIT_MCP_RATE_LIMIT and REEL_KIT_MCP_TIMEOUT. The Actor does not render an MP4 video, so video_job_id is null unless an upstream row carries one."
+  },
+  "tools": [
+    {
+      "name": "product_url_to_reel_kit",
+      "title": "Product URL to Problem/Solution Reel Kit",
+      "description": "Turn a public product page URL into an editable short-video reel kit: three distinct opening hooks, a problem/solution voiceover script, a scene-by-scene shot list, 9:16 AI-video prompts, page-grounded supporting facts and an optional video_job_id field. Requires APIFY_TOKEN. Published Apify price schedule: $0.05 per validated kit on Free and Bronze ($0.045 Silver, $0.04 Gold and above), with a $0 kit charge on blocked, thin, missing or unsupported-claim pages. Check the Apify pricing page for the active schedule.",
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      },
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "product_url": {
+            "type": "string",
+            "title": "Product URL",
+            "pattern": "^https?://",
+            "minLength": 8,
+            "maxLength": 2048,
+            "description": "Public HTTP or HTTPS product page URL that permits automated retrieval, for example a Shopify, WooCommerce or DTC product page. One URL is enough; no prompt is required. Example: https://www.peakdesign.com/products/tech-pouch"
+          },
+          "tone": {
+            "type": "string",
+            "title": "Tone cue",
+            "default": "direct-ugc",
+            "minLength": 1,
+            "maxLength": 120,
+            "description": "Optional voiceover and hook tone cue, for example direct-ugc, skeptical-reviewer, founder-demo, problem-first-urgent, calm-minimal or a short custom style note."
+          }
+        },
+        "required": ["product_url"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

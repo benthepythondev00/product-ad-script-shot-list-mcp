@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "product-ad-script-shot-list": {
+      "command": "node",
+      "args": ["/absolute/path/to/product-ad-script-shot-list-mcp/dist/index.js"],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

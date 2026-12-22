@@ -1,0 +1,50 @@
+{
+  "name": "product-ad-script-shot-list-mcp",
+  "version": "1.0.0",
+  "description": "Turn a product URL into a reel kit: hooks, script, shot list and page facts. MCP server over the Product Ad Script & Shot List Apify Actor.",
+  "type": "module",
+  "bin": {
+    "product-ad-script-shot-list-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "tools.json",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test tests/test_server.mjs",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/product-ad-script-shot-list-mcp.git"
+  },
+  "homepage": "https://apify.com/benthepythondev/product-ad-script-shot-list-api",
+  "bugs": {
+    "url": "https://github.com/benthepythondev00/product-ad-script-shot-list-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "product-url",
+    "reel-kit",
+    "tiktok-shop",
+    "ugc",
+    "ad-script",
+    "shot-list",
+    "apify"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

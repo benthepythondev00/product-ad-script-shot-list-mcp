@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install dev dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Typecheck and build
+        run: npm run typecheck && npm run build
+      - name: Run offline tests
+        run: npm test
+      - name: Verify manifest and registry metadata agree
+        run: |
+          node -e '
+          const fs = require("fs");
+          const tools = JSON.parse(fs.readFileSync("tools.json", "utf8"));
+          const manifest = JSON.parse(fs.readFileSync("manifest.json", "utf8"));
+          const server = JSON.parse(fs.readFileSync("server.json", "utf8"));
+          const names = tools.tools.map((tool) => tool.name);
+          if (names.length !== 1 || names[0] !== "product_url_to_reel_kit") process.exit(1);
+          if (manifest.tools.length !== 1 || manifest.tools[0].name !== names[0]) process.exit(1);
+          if (server.packages[0].version !== manifest.version || server.version !== manifest.version) process.exit(1);
+          if (server.description.length > 100) process.exit(1);
+          console.log("manifest and registry metadata ok");
+          '

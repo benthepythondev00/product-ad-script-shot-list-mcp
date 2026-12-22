@@ -1,0 +1,24 @@
+# Product Ad Script & Shot List MCP
+
+> One stdio MCP tool over the Product Ad Script & Shot List Apify Actor: turn a public product URL into three opening hooks, a problem/solution voiceover script, a shot list with 9:16 AI-video prompts and page-grounded facts.
+
+- Repository: https://github.com/benthepythondev00/product-ad-script-shot-list-mcp
+- Apify Actor: https://apify.com/benthepythondev/product-ad-script-shot-list-api
+- Apify pricing: https://apify.com/benthepythondev/product-ad-script-shot-list-api/pricing
+- Hosted Apify MCP remote endpoint: https://mcp.apify.com/?tools=benthepythondev/product-ad-script-shot-list-api
+- Glama: https://glama.ai/mcp/servers/benthepythondev00/product-ad-script-shot-list-mcp
+- Official MCP Registry: io.github.benthepythondev00/product-ad-script-shot-list
+
+## Tools
+
+- `product_url_to_reel_kit`: turns a public product page URL into a reel kit. Returns `hooks` (3 distinct opening lines with supporting facts), `script` (voiceover lines and beats), `shot_list` (shot directions, on-screen text, 9:16 AI-video prompts and supporting facts), `facts`, `validation`, `charged`, `billed_event`, `run_id` and `video_job_id` (null because the Actor does not render video). Requires `APIFY_TOKEN`.
+
+## Limits and price
+
+- Published Apify schedule: `product-reel-kit` $0.05 per validated kit on Free and Bronze ($0.045 Silver, $0.04 Gold and above), effective 2027-01-04T11:05:15Z; the Apify pricing page is authoritative. Blocked, thin, missing or unsupported-claim pages cost $0 for the kit event.
+- 12 paid calls per minute per process (`REEL_KIT_MCP_RATE_LIMIT`), 150 second upstream timeout (`REEL_KIT_MCP_TIMEOUT`).
+- Call log at `~/.product-ad-script-shot-list-mcp/calls.jsonl` (override with `REEL_KIT_MCP_LOG`); no API key or full product URL is logged.
+
+## Setup
+
+Set `APIFY_TOKEN`, then run `node dist/index.js`. Claude, Cursor, VS Code and ChatGPT setup, prompts, sample outputs and FAQ: https://github.com/benthepythondev00/product-ad-script-shot-list-mcp#readme
